@@ -29,3 +29,10 @@
 15.Bit Manipulation ->
 
 16.String -> 1
+
+
+
+
+
+
+LWS secret key -> h<#@B2SRZ<?M.@&/Aa^pfz.)0(PunsODR)!$*El$)qlhurFt{AOJG3$r!*y:e0F@
